@@ -31,6 +31,8 @@ It is important that code-level customizations to Primer be done inside a [must-
 add_filter( 'primer_author_credit', '__return_false' );
 ```
 
+In the example above, we added a filter for `primer_author_credit` (which returns `true` by default) to now return a value of `false`.
+
 In your WordPress Dashboard, navigate to **Plugins > Must-Use** and you will see your new plugin listed here. Notice that you cannot Deactivate or Delete a must-use plugin. Your plugin will be automatically loaded with WordPress _before_ themes or plugins are loaded, and will not be affected by other plugin, theme, or core updates.
 
 ![Must-Use Plugins UI](https://www.evernote.com/l/AAJCCEIURdNMgo-UJXWW2dRHpuM5o-HdyYkB/image.png)
