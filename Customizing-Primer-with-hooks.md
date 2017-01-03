@@ -1,10 +1,10 @@
 Primer has contains many built-in actions and filters that allow you to fine-tune the behavior of the theme.
 
-However, **you should never edit the Primer theme files directly** otherwise your customizations will be lost when Primer updates.
+However, **you should never edit the Primer theme files directly**, otherwise your customizations will be lost when Primer updates.
 
 It is important that code-level customizations to Primer be done inside a [must-use plugin](https://codex.wordpress.org/Must_Use_Plugins).
 
-> Must-use plugins (MU Plugins) are installed in a special directory inside the `wp-content` directory and are automatically enabled on all sites in the installation. Must-use plugins do not show in the default list of plugins on the Plugins page of the WordPress Dashboard and can only be deactivated by removing the plugin file from the `mu-plugins` directory.
+> Must-use plugins (MU Plugins) are installed in a special directory inside the `wp-content` directory and are automatically activated on your WordPress site. Must-use plugins do not show in the default list of "Active" on the Plugins page of the WordPress Dashboard, and they can only be deactivated by removing the plugin file from the `mu-plugins` directory.
 
 ## How to create a must-use plugin
 
@@ -31,6 +31,6 @@ It is important that code-level customizations to Primer be done inside a [must-
 add_filter( 'primer_author_credit', '__return_false' );
 ```
 
-In your WordPress Dashboard, navigate to *Plugins > Must-Use* and you will see your new plugin listed here. Notice that you cannot Deactivate or Delete a must-use plugin. Your plugin will be automatically loaded with WordPress _before_ themes or plugins are loaded, and will not be affected by other plugin, theme, or core updates.
+In your WordPress Dashboard, navigate to **Plugins > Must-Use** and you will see your new plugin listed here. Notice that you cannot Deactivate or Delete a must-use plugin. Your plugin will be automatically loaded with WordPress _before_ themes or plugins are loaded, and will not be affected by other plugin, theme, or core updates.
 
 ![Must-Use Plugins UI](https://www.evernote.com/l/AAJCCEIURdNMgo-UJXWW2dRHpuM5o-HdyYkB/image.png)
