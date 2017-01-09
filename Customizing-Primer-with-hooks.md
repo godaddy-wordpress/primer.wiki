@@ -1,8 +1,8 @@
 Primer has contains many built-in actions and filters that allow you to fine-tune the behavior of the theme.
 
-However, **you should never edit the Primer theme files directly**, otherwise your customizations will be lost when Primer updates.
+**You should never edit theme files directly**, otherwise your customizations will be lost when the theme receives updates.
 
-It is important that code-level customizations to Primer be done inside a [must-use plugin](https://codex.wordpress.org/Must_Use_Plugins).
+For that reason, it is important that code-level customizations to Primer (and/or its child themes) be done inside a [must-use plugin](https://codex.wordpress.org/Must_Use_Plugins).
 
 > Must-use plugins (MU Plugins) are installed in a special directory inside the `wp-content` directory and are automatically activated on your WordPress site. Must-use plugins do not show in the default list of "Active" on the Plugins page of the WordPress Dashboard, and they can only be deactivated by removing the plugin file from the `mu-plugins` directory.
 
