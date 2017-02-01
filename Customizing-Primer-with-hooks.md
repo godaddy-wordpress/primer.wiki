@@ -10,7 +10,7 @@ For that reason, it is important that code-level customizations to Primer (and/o
 
 1. Use SFTP or SSH to access the filesystem of your WordPress install.
 2. Inside the `wp-content` directory of your WordPress install, create a new directory named: `mu-plugins`
-3. [Set the file permissions](https://codex.wordpress.org/Changing_File_Permissions) on `mu-plugins` to `0755`.
+3. [Set the file permissions](https://codex.wordpress.org/Changing_File_Permissions) on the `mu-plugins` directory to `0755`.
 4. Save a new file on your computer named `my-customizations.php` and open it in favorite code editor.
 5. Place all the necessary PHP code for your hooks into the file and save it.
 6. Upload the `my-customizations.php` file to your web server inside the newly-created `wp-content/mu-plugins` directory.
