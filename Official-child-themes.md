@@ -1,4 +1,4 @@
-##Activation
+## Activation
 
 Activation is a Primer child theme with a colorful, fitness-focused design.
 
